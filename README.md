@@ -2,6 +2,7 @@
 
 ByteQuest is a gamified 2D simulation learning platform for Computer Systems Servicing (CSS) NC II. Learners practise hands-on missions in an Android app; instructors and administrators use a web dashboard to publish quizzes, evaluate work and release results in real time.
 
+- **Full source code:** https://github.com/Yukata02/ByteQuest-Capstone-Project
 - **Landing page:** https://bytequest-landing.vercel.app
 - **Web dashboard (instructor and admin):** https://bytequest-alpha.vercel.app
 - **Android app (APK v1.2.0):** [GitHub release v1.2.0](https://github.com/Yukata02/bytequest-landing/releases/tag/v1.2.0)
